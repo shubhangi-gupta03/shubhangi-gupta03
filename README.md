@@ -89,13 +89,13 @@ class ShubhangiGupta:
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=shubhangi-gupta03&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=ffffff"/>
+<img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhangi-gupta03&theme=tokyonight"/>
 &nbsp;&nbsp;
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhangi-gupta03&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=ffffff&langs_count=8"/>
+<img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shubhangi-gupta03&theme=tokyonight"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhangi-gupta03&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA"/>
+<img src="https://streak-stats.demolab.com/?user=shubhangi-gupta03&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA"/>
 
 </div>
 
@@ -199,11 +199,16 @@ $ cat current_projects.txt
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Achievements
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=shubhangi-gupta03&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1)](https://github.com/shubhangi-gupta03)
+![](https://img.shields.io/badge/🛡️_Zero_Trust_Builder-A78BFA?style=for-the-badge&logoColor=white)
+![](https://img.shields.io/badge/🤖_AI_Security_Engineer-A78BFA?style=for-the-badge&logoColor=white)
+![](https://img.shields.io/badge/🔍_Penetration_Tester-A78BFA?style=for-the-badge&logoColor=white)
+![](https://img.shields.io/badge/⚡_Full_Stack_Developer-A78BFA?style=for-the-badge&logoColor=white)
+![](https://img.shields.io/badge/🚀_Open_Source_Contributor-A78BFA?style=for-the-badge&logoColor=white)
+![](https://img.shields.io/badge/🧠_ML_Engineer-A78BFA?style=for-the-badge&logoColor=white)
 
 </div>
 
