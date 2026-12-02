@@ -1,0 +1,291 @@
+<svg viewBox="0 0 800 320" width="800" height="320" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="glow2" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="6" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <radialGradient id="globeGrad" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#00FF41" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#040D06"/>
+    <stop offset="50%" stop-color="#071510"/>
+    <stop offset="100%" stop-color="#040D06"/>
+  </linearGradient>
+  <style><![CDATA[
+    .m  { font-family:'Courier New',monospace; font-size:11px; fill:#00FF41; }
+    .md { font-family:'Courier New',monospace; font-size:11px; fill:#004F12; }
+    .t  { font-family:'Courier New',monospace; font-size:9px;  fill:#00FF41; }
+    .td { font-family:'Courier New',monospace; font-size:9px;  fill:#005C1A; }
+    .h  { font-family:'Courier New',monospace; font-size:17px; fill:#00FF41; font-weight:bold; }
+    .s  { font-family:'Courier New',monospace; font-size:10px; fill:#00FF41; }
+
+    @keyframes scan  { 0%{transform:translateY(0);opacity:.5} 100%{transform:translateY(320px);opacity:0} }
+    @keyframes pulse { 0%,100%{opacity:.15} 50%{opacity:.7} }
+    @keyframes pulseB{ 0%,100%{opacity:.6}  50%{opacity:.15} }
+    @keyframes blink { 0%,49%{opacity:1} 50%,100%{opacity:0} }
+    @keyframes f1    { 0%,100%{opacity:.1}  40%{opacity:.9}  70%{opacity:.6} }
+    @keyframes f2    { 0%,100%{opacity:.7}  40%{opacity:.1}  70%{opacity:.4} }
+    @keyframes f3    { 0%,100%{opacity:.4}  30%{opacity:.9}  80%{opacity:.2} }
+    @keyframes f4    { 0%,100%{opacity:.8}  50%{opacity:.1}  90%{opacity:.5} }
+    @keyframes f5    { 0%,100%{opacity:.2}  60%{opacity:1}   80%{opacity:.4} }
+
+    @keyframes ca{ 0%,100%{opacity:0} 10%{opacity:.9} 20%{opacity:.6} 35%{opacity:0} 60%{opacity:0} 70%{opacity:.8} 85%{opacity:.3} 98%{opacity:0} }
+    @keyframes cb{ 0%,100%{opacity:0}  5%{opacity:.8} 15%{opacity:.5} 28%{opacity:0} 50%{opacity:0} 58%{opacity:.9} 72%{opacity:.4} 90%{opacity:0} }
+    @keyframes cc{ 0%,100%{opacity:0} 18%{opacity:1}  30%{opacity:.7} 45%{opacity:0} 68%{opacity:0} 76%{opacity:.8} 92%{opacity:.2} 100%{opacity:0} }
+    @keyframes cd{ 0%,100%{opacity:0}  8%{opacity:.9} 20%{opacity:.6} 32%{opacity:0} 55%{opacity:0} 65%{opacity:1}  80%{opacity:.5} 95%{opacity:0} }
+    @keyframes ce{ 0%,100%{opacity:0} 22%{opacity:.8} 35%{opacity:.5} 50%{opacity:0} 72%{opacity:0} 82%{opacity:.9} 96%{opacity:.1} 100%{opacity:0} }
+
+    .c1{animation:ca 3.8s infinite}         .c1b{animation:ca 3.8s 1.9s infinite}
+    .c2{animation:cb 4.5s infinite}         .c2b{animation:cb 4.5s 2.2s infinite}
+    .c3{animation:cc 5.1s infinite}         .c3b{animation:cc 5.1s 2.6s infinite}
+    .c4{animation:cd 4.0s infinite}         .c4b{animation:cd 4.0s 2.0s infinite}
+    .c5{animation:ce 3.5s infinite}         .c5b{animation:ce 3.5s 1.7s infinite}
+
+    .scan{animation:scan 2.8s linear infinite}
+    .p1{animation:pulse 2.2s ease-in-out infinite}
+    .p2{animation:pulseB 2.2s ease-in-out infinite}
+    .p3{animation:pulse 3s ease-in-out .8s infinite}
+    .bk{animation:blink 1s step-end infinite}
+    .a1{animation:f1 3s ease-in-out infinite}
+    .a2{animation:f2 3.5s ease-in-out .5s infinite}
+    .a3{animation:f3 4s ease-in-out 1s infinite}
+    .a4{animation:f4 2.8s ease-in-out 1.5s infinite}
+    .a5{animation:f5 3.8s ease-in-out 2s infinite}
+  ]]></style>
+</defs>
+
+<!-- BG -->
+<rect width="800" height="320" fill="url(#bg)"/>
+
+<!-- Subtle grid -->
+<g stroke="#00FF41" stroke-width=".4" opacity=".06">
+  <line x1="50"  y1="0" x2="50"  y2="320"/> <line x1="100" y1="0" x2="100" y2="320"/>
+  <line x1="150" y1="0" x2="150" y2="320"/> <line x1="200" y1="0" x2="200" y2="320"/>
+  <line x1="600" y1="0" x2="600" y2="320"/> <line x1="650" y1="0" x2="650" y2="320"/>
+  <line x1="700" y1="0" x2="700" y2="320"/> <line x1="750" y1="0" x2="750" y2="320"/>
+  <line x1="0" y1="80"  x2="800" y2="80"/>  <line x1="0" y1="160" x2="800" y2="160"/>
+  <line x1="0" y1="240" x2="800" y2="240"/>
+</g>
+
+<!-- ═══ LEFT MATRIX RAIN ═══ -->
+<text x="14"  y="20"  class="m c1">1</text>  <text x="14"  y="32"  class="m c1">0</text>
+<text x="14"  y="44"  class="m c1">F</text>  <text x="14"  y="56"  class="md c1">A</text>
+<text x="14"  y="68"  class="m c2">3</text>  <text x="14"  y="80"  class="m c1b">7</text>
+<text x="14"  y="92"  class="m c1b">E</text> <text x="14"  y="104" class="md c2">9</text>
+<text x="14"  y="116" class="m c2">B</text>  <text x="14"  y="128" class="m c2">5</text>
+<text x="14"  y="140" class="md c2b">D</text><text x="14"  y="152" class="m c3">0</text>
+<text x="14"  y="164" class="m c3">1</text>  <text x="14"  y="176" class="md c3">C</text>
+<text x="14"  y="188" class="m c3b">8</text> <text x="14"  y="200" class="m c4">F</text>
+<text x="14"  y="212" class="md c4">3</text> <text x="14"  y="224" class="m c4b">A</text>
+<text x="14"  y="236" class="md c5">7</text> <text x="14"  y="248" class="m c5">2</text>
+<text x="14"  y="260" class="m c5b">E</text> <text x="14"  y="272" class="md c1">9</text>
+<text x="14"  y="284" class="m c2">D</text>  <text x="14"  y="296" class="md c3">C</text>
+
+<text x="26"  y="12"  class="md c3">0</text> <text x="26"  y="24"  class="m c3">1</text>
+<text x="26"  y="36"  class="m c3b">1</text> <text x="26"  y="48"  class="md c4">0</text>
+<text x="26"  y="60"  class="m c4">F</text>  <text x="26"  y="72"  class="m c4b">A</text>
+<text x="26"  y="84"  class="md c5">3</text> <text x="26"  y="96"  class="m c5">7</text>
+<text x="26"  y="108" class="m c5b">9</text> <text x="26"  y="120" class="md c1">B</text>
+<text x="26"  y="132" class="m c1">D</text>  <text x="26"  y="144" class="md c1b">C</text>
+<text x="26"  y="156" class="m c2">2</text>  <text x="26"  y="168" class="md c2">E</text>
+<text x="26"  y="180" class="m c2b">5</text> <text x="26"  y="192" class="md c3">1</text>
+<text x="26"  y="204" class="m c3">0</text>  <text x="26"  y="216" class="md c3b">F</text>
+<text x="26"  y="228" class="m c4">A</text>  <text x="26"  y="240" class="md c4">3</text>
+<text x="26"  y="252" class="m c4b">7</text> <text x="26"  y="264" class="md c5">9</text>
+<text x="26"  y="276" class="m c5">B</text>  <text x="26"  y="288" class="md c5b">D</text>
+<text x="26"  y="300" class="m c1">C</text>
+
+<text x="38"  y="18"  class="m c5">E</text>  <text x="38"  y="30"  class="md c5">5</text>
+<text x="38"  y="42"  class="m c5b">1</text> <text x="38"  y="54"  class="m c1">0</text>
+<text x="38"  y="66"  class="md c1">F</text> <text x="38"  y="78"  class="m c1b">A</text>
+<text x="38"  y="90"  class="md c2">3</text> <text x="38"  y="102" class="m c2">7</text>
+<text x="38"  y="114" class="m c2b">9</text> <text x="38"  y="126" class="md c3">B</text>
+<text x="38"  y="138" class="m c3">D</text>  <text x="38"  y="150" class="md c3b">C</text>
+<text x="38"  y="162" class="m c4">2</text>  <text x="38"  y="174" class="md c4">E</text>
+<text x="38"  y="186" class="m c4b">5</text> <text x="38"  y="198" class="md c5">1</text>
+<text x="38"  y="210" class="m c5">0</text>  <text x="38"  y="222" class="md c5b">F</text>
+<text x="38"  y="234" class="m c1">A</text>  <text x="38"  y="246" class="md c1">3</text>
+<text x="38"  y="258" class="m c1b">7</text> <text x="38"  y="270" class="md c2">9</text>
+<text x="38"  y="282" class="m c2">B</text>  <text x="38"  y="294" class="md c2b">D</text>
+
+<!-- ═══ LEFT TERMINAL ═══ -->
+<g transform="translate(55,15)">
+  <text x="0" y="0"   class="h" filter="url(#glow)">0x3F2A</text>
+  <text x="0" y="22"  class="t a1">DATA_FLOW_STREAM:</text>
+  <text x="0" y="34"  class="td a2">  PKTS: 0xAF3D..C2</text>
+  <text x="0" y="46"  class="t a3">  ENC:  AES-256-GCM</text>
+  <text x="0" y="58"  class="td a4">  LAT:  0.003ms</text>
+  <text x="0" y="76"  class="t a5">GEO-CONTROL:</text>
+  <text x="0" y="88"  class="td a1">  NODES: 847 ACTIVE</text>
+  <text x="0" y="100" class="t a2">  REGION: GLOBAL</text>
+  <text x="0" y="118" class="t a3">USER_ID: ADMIN</text>
+  <text x="0" y="130" class="td a4">ACCESS:  ROOT</text>
+  <text x="0" y="142" class="t a5">CLEARANCE: LVL-5</text>
+  <text x="0" y="162" class="td a1">/</text>
+  <text x="0" y="176" class="t a2">SYSTEM_STATUS:</text>
+  <text x="0" y="188" class="t" filter="url(#glow)">  ONLINE <tspan class="bk">█</tspan></text>
+  <text x="0" y="208" class="td a3">FIREWALL: ACTIVE</text>
+  <text x="0" y="220" class="t a4">IDS:      ARMED</text>
+  <text x="0" y="232" class="td a5">THREAT:   LOW</text>
+  <text x="0" y="252" class="t a1">PACKETS_IN:  10,482</text>
+  <text x="0" y="264" class="td a2">PACKETS_OUT:  8,901</text>
+  <text x="0" y="276" class="t a3">BLOCKED:        247</text>
+</g>
+
+<!-- ═══ CENTER GLOBE ═══ -->
+<g transform="translate(400,160)">
+  <!-- Outer ambient glow -->
+  <circle cx="0" cy="0" r="115" fill="url(#globeGrad)" class="p1"/>
+  <!-- Outer pulse rings -->
+  <circle cx="0" cy="0" r="100" fill="none" stroke="#00FF41" stroke-width=".5" opacity=".2" class="p1"/>
+  <circle cx="0" cy="0" r="107" fill="none" stroke="#00FF41" stroke-width=".3" stroke-dasharray="6 10" opacity=".25" class="p2"/>
+  <!-- Main globe circle -->
+  <circle cx="0" cy="0" r="88" fill="none" stroke="#00FF41" stroke-width="1.3" filter="url(#glow)" opacity=".95"/>
+  <!-- Latitude ellipses -->
+  <ellipse cx="0" cy="-62" rx="60"  ry="13" fill="none" stroke="#00FF41" stroke-width=".6" opacity=".45"/>
+  <ellipse cx="0" cy="-32" rx="82"  ry="18" fill="none" stroke="#00FF41" stroke-width=".7" opacity=".55"/>
+  <ellipse cx="0" cy="0"   rx="88"  ry="21" fill="none" stroke="#00FF41" stroke-width=".9" opacity=".65"/>
+  <ellipse cx="0" cy="32"  rx="82"  ry="18" fill="none" stroke="#00FF41" stroke-width=".7" opacity=".55"/>
+  <ellipse cx="0" cy="62"  rx="60"  ry="13" fill="none" stroke="#00FF41" stroke-width=".6" opacity=".45"/>
+  <!-- Meridians -->
+  <ellipse cx="0" cy="0" rx="22"  ry="88" fill="none" stroke="#00FF41" stroke-width=".6" opacity=".45"/>
+  <ellipse cx="0" cy="0" rx="58"  ry="88" fill="none" stroke="#00FF41" stroke-width=".6" opacity=".45"/>
+  <ellipse cx="0" cy="0" rx="42"  ry="88" fill="none" stroke="#00FF41" stroke-width=".5" opacity=".35" transform="rotate(55)"/>
+  <!-- Center dot -->
+  <circle cx="0" cy="0" r="4" fill="#00FF41" filter="url(#glow2)" class="p1"/>
+  <!-- Data nodes -->
+  <circle cx="32"  cy="-48" r="3" fill="#00FF41" filter="url(#glow)" class="a1"/>
+  <circle cx="-52" cy="22"  r="3" fill="#00FF41" filter="url(#glow)" class="a2"/>
+  <circle cx="62"  cy="28"  r="3" fill="#00FF41" filter="url(#glow)" class="a3"/>
+  <circle cx="-22" cy="-68" r="2.5" fill="#00FF41" filter="url(#glow)" class="a4"/>
+  <circle cx="72"  cy="-18" r="2.5" fill="#00FF41" filter="url(#glow)" class="a5"/>
+  <circle cx="-68" cy="-32" r="2.5" fill="#00FF41" filter="url(#glow)" class="a1"/>
+  <circle cx="12"  cy="78"  r="2.5" fill="#00FF41" filter="url(#glow)" class="a2"/>
+  <!-- Node connection lines -->
+  <line x1="32"  y1="-48" x2="-52" y2="22"  stroke="#00FF41" stroke-width=".5" class="a3" opacity=".35"/>
+  <line x1="-52" y1="22"  x2="62"  y2="28"  stroke="#00FF41" stroke-width=".5" class="a4" opacity=".35"/>
+  <line x1="32"  y1="-48" x2="72"  y2="-18" stroke="#00FF41" stroke-width=".5" class="a5" opacity=".35"/>
+  <line x1="-22" y1="-68" x2="-68" y2="-32" stroke="#00FF41" stroke-width=".5" class="a1" opacity=".35"/>
+  <line x1="62"  y1="28"  x2="12"  y2="78"  stroke="#00FF41" stroke-width=".5" class="a2" opacity=".35"/>
+  <!-- Globe label -->
+  <text x="0" y="112" text-anchor="middle" class="s" filter="url(#glow)">◆ GLOBAL_NETWORK ◆</text>
+</g>
+
+<!-- ═══ RIGHT MATRIX RAIN ═══ -->
+<text x="570" y="22"  class="md c5">9</text> <text x="570" y="34"  class="m c5">D</text>
+<text x="570" y="46"  class="md c5b">C</text> <text x="570" y="58"  class="m c1">B</text>
+<text x="570" y="70"  class="md c1">5</text>  <text x="570" y="82"  class="m c1b">E</text>
+<text x="570" y="94"  class="md c2">1</text>  <text x="570" y="106" class="m c2">0</text>
+<text x="570" y="118" class="md c2b">F</text> <text x="570" y="130" class="m c3">A</text>
+<text x="570" y="142" class="md c3">3</text>  <text x="570" y="154" class="m c3b">7</text>
+<text x="570" y="166" class="md c4">9</text>  <text x="570" y="178" class="m c4">B</text>
+<text x="570" y="190" class="md c4b">D</text> <text x="570" y="202" class="m c5">C</text>
+<text x="570" y="214" class="md c5">2</text>  <text x="570" y="226" class="m c5b">E</text>
+<text x="570" y="238" class="md c1">5</text>  <text x="570" y="250" class="m c1">1</text>
+<text x="570" y="262" class="md c1b">0</text> <text x="570" y="274" class="m c2">F</text>
+<text x="570" y="286" class="md c2">A</text>  <text x="570" y="298" class="m c2b">3</text>
+
+<text x="582" y="10"  class="m c2">F</text>  <text x="582" y="22"  class="md c2">3</text>
+<text x="582" y="34"  class="m c2b">A</text> <text x="582" y="46"  class="md c3">7</text>
+<text x="582" y="58"  class="m c3">9</text>  <text x="582" y="70"  class="md c3b">B</text>
+<text x="582" y="82"  class="m c4">D</text>  <text x="582" y="94"  class="md c4">C</text>
+<text x="582" y="106" class="m c4b">2</text> <text x="582" y="118" class="md c5">E</text>
+<text x="582" y="130" class="m c5">5</text>  <text x="582" y="142" class="md c5b">1</text>
+<text x="582" y="154" class="m c1">0</text>  <text x="582" y="166" class="md c1">F</text>
+<text x="582" y="178" class="m c1b">A</text> <text x="582" y="190" class="md c2">3</text>
+<text x="582" y="202" class="m c2">7</text>  <text x="582" y="214" class="md c2b">9</text>
+<text x="582" y="226" class="m c3">B</text>  <text x="582" y="238" class="md c3">D</text>
+<text x="582" y="250" class="m c3b">C</text> <text x="582" y="262" class="md c4">2</text>
+<text x="582" y="274" class="m c4">E</text>  <text x="582" y="286" class="md c4b">5</text>
+<text x="582" y="298" class="m c5">1</text>
+
+<text x="594" y="16"  class="md c4">0</text> <text x="594" y="28"  class="m c4">F</text>
+<text x="594" y="40"  class="md c4b">A</text> <text x="594" y="52"  class="m c5">3</text>
+<text x="594" y="64"  class="md c5">7</text>  <text x="594" y="76"  class="m c5b">9</text>
+<text x="594" y="88"  class="md c1">B</text>  <text x="594" y="100" class="m c1">D</text>
+<text x="594" y="112" class="md c1b">C</text> <text x="594" y="124" class="m c2">2</text>
+<text x="594" y="136" class="md c2">E</text>  <text x="594" y="148" class="m c2b">5</text>
+<text x="594" y="160" class="md c3">1</text>  <text x="594" y="172" class="m c3">0</text>
+<text x="594" y="184" class="md c3b">F</text> <text x="594" y="196" class="m c4">A</text>
+<text x="594" y="208" class="md c4">3</text>  <text x="594" y="220" class="m c4b">7</text>
+<text x="594" y="232" class="md c5">9</text>  <text x="594" y="244" class="m c5">B</text>
+<text x="594" y="256" class="md c5b">D</text> <text x="594" y="268" class="m c1">C</text>
+<text x="594" y="280" class="md c1">2</text>  <text x="594" y="292" class="m c1b">E</text>
+<text x="594" y="304" class="md c2">5</text>
+
+<!-- ═══ RIGHT TERMINAL ═══ -->
+<g transform="translate(610,15)">
+  <text x="0" y="0"   class="h" filter="url(#glow)">0x3F2A</text>
+  <text x="0" y="22"  class="t a3">INTRUSION_DETECT:</text>
+  <text x="0" y="34"  class="td a4">  SCAN:   ACTIVE</text>
+  <text x="0" y="46"  class="t a5">  ALERTS: 0</text>
+  <text x="0" y="58"  class="td a1">  MODE:   STEALTH</text>
+  <text x="0" y="76"  class="t a2">ZERO_TRUST_ENGINE:</text>
+  <text x="0" y="88"  class="td a3">  VERIFY: ALWAYS</text>
+  <text x="0" y="100" class="t a4">  TRUST:  NEVER</text>
+  <text x="0" y="118" class="t a5">AI_ANOMALY_SCAN:</text>
+  <text x="0" y="130" class="t" filter="url(#glow)">  MODEL: ONNX v2 <tspan class="bk">▌</tspan></text>
+  <text x="0" y="142" class="td a1">  CONF:  99.7%</text>
+  <text x="0" y="162" class="t a2">NET_TRAFFIC:</text>
+  <text x="0" y="174" class="td a3">  IN:  2.4 GB/s</text>
+  <text x="0" y="186" class="t a4">  OUT: 1.8 GB/s</text>
+  <text x="0" y="206" class="t a5">VULN_SCAN:</text>
+  <text x="0" y="218" class="td a1">  CRITICAL: 0</text>
+  <text x="0" y="230" class="t a2">  HIGH:     2</text>
+  <text x="0" y="242" class="td a3">  MEDIUM:   7</text>
+  <text x="0" y="262" class="t a4">PENTEST_MODE:</text>
+  <text x="0" y="274" class="t" filter="url(#glow)">  ARMED <tspan class="bk">█</tspan></text>
+</g>
+
+<!-- Far right rain -->
+<text x="770" y="20"  class="m c3">1</text>  <text x="770" y="32"  class="md c3">0</text>
+<text x="770" y="44"  class="m c3b">F</text> <text x="770" y="56"  class="md c4">A</text>
+<text x="770" y="68"  class="m c4">3</text>  <text x="770" y="80"  class="md c4b">7</text>
+<text x="770" y="92"  class="m c5">9</text>  <text x="770" y="104" class="md c5">B</text>
+<text x="770" y="116" class="m c5b">D</text> <text x="770" y="128" class="md c1">C</text>
+<text x="770" y="140" class="m c1">2</text>  <text x="770" y="152" class="md c1b">E</text>
+<text x="770" y="164" class="m c2">5</text>  <text x="770" y="176" class="md c2">1</text>
+<text x="770" y="188" class="m c2b">0</text> <text x="770" y="200" class="md c3">F</text>
+<text x="770" y="212" class="m c3">A</text>  <text x="770" y="224" class="md c3b">3</text>
+<text x="770" y="236" class="m c4">7</text>  <text x="770" y="248" class="md c4">9</text>
+<text x="770" y="260" class="m c4b">B</text> <text x="770" y="272" class="md c5">D</text>
+<text x="770" y="284" class="m c5">C</text>  <text x="770" y="296" class="md c5b">2</text>
+
+<text x="782" y="12"  class="md c1">A</text> <text x="782" y="24"  class="m c1">3</text>
+<text x="782" y="36"  class="md c1b">7</text> <text x="782" y="48"  class="m c2">9</text>
+<text x="782" y="60"  class="md c2">B</text>  <text x="782" y="72"  class="m c2b">D</text>
+<text x="782" y="84"  class="md c3">C</text>  <text x="782" y="96"  class="m c3">2</text>
+<text x="782" y="108" class="md c3b">E</text> <text x="782" y="120" class="m c4">5</text>
+<text x="782" y="132" class="md c4">1</text>  <text x="782" y="144" class="m c4b">0</text>
+<text x="782" y="156" class="md c5">F</text>  <text x="782" y="168" class="m c5">A</text>
+<text x="782" y="180" class="md c5b">3</text> <text x="782" y="192" class="m c1">7</text>
+<text x="782" y="204" class="md c1">9</text>  <text x="782" y="216" class="m c1b">B</text>
+<text x="782" y="228" class="md c2">D</text>  <text x="782" y="240" class="m c2">C</text>
+<text x="782" y="252" class="md c2b">2</text> <text x="782" y="264" class="m c3">E</text>
+<text x="782" y="276" class="md c3">5</text>  <text x="782" y="288" class="m c3b">1</text>
+<text x="782" y="300" class="md c4">0</text>
+
+<!-- ═══ HUD FRAME ═══ -->
+<!-- Corner brackets -->
+<g stroke="#00FF41" stroke-width="1.8" fill="none" opacity=".8">
+  <polyline points="5,28 5,5 28,5"/>
+  <polyline points="772,5 795,5 795,28"/>
+  <polyline points="5,292 5,315 28,315"/>
+  <polyline points="772,315 795,315 795,292"/>
+</g>
+<!-- Border lines -->
+<line x1="30"  y1="5"   x2="770" y2="5"   stroke="#00FF41" stroke-width=".4" opacity=".25"/>
+<line x1="30"  y1="315" x2="770" y2="315" stroke="#00FF41" stroke-width=".4" opacity=".25"/>
+<!-- Dividers -->
+<line x1="250" y1="8"   x2="250" y2="312" stroke="#00FF41" stroke-width=".3" opacity=".12"/>
+<line x1="550" y1="8"   x2="550" y2="312" stroke="#00FF41" stroke-width=".3" opacity=".12"/>
+
+<!-- Scan line -->
+<rect class="scan" x="0" y="0" width="800" height="2.5" fill="#00FF41" opacity=".12"/>
+</svg>
